@@ -1,41 +1,43 @@
 // Datos de los partidos del Mundial 2026
 const worldCupMatches = [
     // Grupo A
-    { date: '2026-06-11', time: '15:00', home: 'México', homeCode: 'MEX', homeFlagEmoji: '🇲🇽', away: 'Sudáfrica', awayCode: 'RSA', awayFlagEmoji: '🇿🇦', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio Azteca, México', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['Televisa', 'ViX'] },
-    { date: '2026-06-11', time: '22:00', home: 'Corea del Sur', homeCode: 'KOR', homeFlagEmoji: '🇰🇷', away: 'República Checa', awayCode: 'CZE', awayFlagEmoji: '🇨🇿', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio Akron, Zapopan', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-16', time: '18:00', home: 'México', homeCode: 'MEX', homeFlagEmoji: '🇲🇽', away: 'Corea del Sur', awayCode: 'KOR', awayFlagEmoji: '🇰🇷', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio BBVA, Monterrey', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['Televisa', 'ViX'] },
-    { date: '2026-06-16', time: '21:00', home: 'República Checa', homeCode: 'CZE', homeFlagEmoji: '🇨🇿', away: 'Sudáfrica', awayCode: 'RSA', awayFlagEmoji: '🇿🇦', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio NRG, Houston', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-20', time: '18:00', home: 'Sudáfrica', homeCode: 'RSA', homeFlagEmoji: '🇿🇦', away: 'Corea del Sur', awayCode: 'KOR', awayFlagEmoji: '🇰🇷', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio de Los Ángeles', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-20', time: '21:00', home: 'República Checa', homeCode: 'CZE', homeFlagEmoji: '🇨🇿', away: 'México', awayCode: 'MEX', awayFlagEmoji: '🇲🇽', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio de Dallas', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['Televisa', 'ViX'] },
+    { date: '2026-06-11', time: '15:00', home: 'México', homeCode: 'MEX', homeFlagEmoji: '🇲🇽', away: 'Sudáfrica', awayCode: 'RSA', awayFlagEmoji: '🇿🇦', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio Azteca, México', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['Televisa', 'ViX'], group: 'A' },
+    { date: '2026-06-11', time: '22:00', home: 'Corea del Sur', homeCode: 'KOR', homeFlagEmoji: '🇰🇷', away: 'República Checa', awayCode: 'CZE', awayFlagEmoji: '🇨🇿', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio Akron, Zapopan', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'A' },
+    { date: '2026-06-16', time: '18:00', home: 'México', homeCode: 'MEX', homeFlagEmoji: '🇲🇽', away: 'Corea del Sur', awayCode: 'KOR', awayFlagEmoji: '🇰🇷', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio BBVA, Monterrey', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['Televisa', 'ViX'], group: 'A' },
+    { date: '2026-06-16', time: '21:00', home: 'República Checa', homeCode: 'CZE', homeFlagEmoji: '🇨🇿', away: 'Sudáfrica', awayCode: 'RSA', awayFlagEmoji: '🇿🇦', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio NRG, Houston', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'A' },
+    { date: '2026-06-20', time: '18:00', home: 'Sudáfrica', homeCode: 'RSA', homeFlagEmoji: '🇿🇦', away: 'Corea del Sur', awayCode: 'KOR', awayFlagEmoji: '🇰🇷', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio de Los Ángeles', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'A' },
+    { date: '2026-06-20', time: '21:00', home: 'República Checa', homeCode: 'CZE', homeFlagEmoji: '🇨🇿', away: 'México', awayCode: 'MEX', awayFlagEmoji: '🇲🇽', stage: 'Fase de Grupos - Grupo A', stadium: 'Estadio de Dallas', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['Televisa', 'ViX'], group: 'A' },
 
     // Grupo B
-    { date: '2026-06-12', time: '15:00', home: 'Canadá', homeCode: 'CAN', homeFlagEmoji: '🇨🇦', away: 'Bosnia y Herzegovina', awayCode: 'BIH', awayFlagEmoji: '🇧🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'BMO Field, Toronto', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-12', time: '21:00', home: 'Qatar', homeCode: 'QAT', homeFlagEmoji: '🇶🇦', away: 'Suiza', awayCode: 'SUI', awayFlagEmoji: '🇨🇭', stage: 'Fase de Grupos - Grupo B', stadium: 'Levi\'s Stadium, Santa Clara', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-17', time: '15:00', home: 'Canadá', homeCode: 'CAN', homeFlagEmoji: '🇨🇦', away: 'Qatar', awayCode: 'QAT', awayFlagEmoji: '🇶🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'Estadio de Filadelfia', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-17', time: '21:00', home: 'Suiza', homeCode: 'SUI', homeFlagEmoji: '🇨🇭', away: 'Bosnia y Herzegovina', awayCode: 'BIH', awayFlagEmoji: '🇧🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'Estadio de Miami', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-21', time: '18:00', home: 'Bosnia y Herzegovina', awayCode: 'BIH', homeFlagEmoji: '🇧🇦', away: 'Canadá', awayCode: 'CAN', awayFlagEmoji: '🇨🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'Estadio de Seattle', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-21', time: '21:00', home: 'Suiza', homeCode: 'SUI', homeFlagEmoji: '🇨🇭', away: 'Qatar', awayCode: 'QAT', awayFlagEmoji: '🇶🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'Estadio de Los Ángeles', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
+    { date: '2026-06-12', time: '15:00', home: 'Canadá', homeCode: 'CAN', homeFlagEmoji: '🇨🇦', away: 'Bosnia y Herzegovina', awayCode: 'BIH', awayFlagEmoji: '🇧🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'BMO Field, Toronto', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'B' },
+    { date: '2026-06-12', time: '21:00', home: 'Qatar', homeCode: 'QAT', homeFlagEmoji: '🇶🇦', away: 'Suiza', awayCode: 'SUI', awayFlagEmoji: '🇨🇭', stage: 'Fase de Grupos - Grupo B', stadium: 'Levi\'s Stadium, Santa Clara', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'B' },
+    { date: '2026-06-17', time: '15:00', home: 'Canadá', homeCode: 'CAN', homeFlagEmoji: '🇨🇦', away: 'Qatar', awayCode: 'QAT', awayFlagEmoji: '🇶🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'Estadio de Filadelfia', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'B' },
+    { date: '2026-06-17', time: '21:00', home: 'Suiza', homeCode: 'SUI', homeFlagEmoji: '🇨🇭', away: 'Bosnia y Herzegovina', awayCode: 'BIH', awayFlagEmoji: '🇧🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'Estadio de Miami', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'B' },
+    { date: '2026-06-21', time: '18:00', home: 'Bosnia y Herzegovina', homeCode: 'BIH', homeFlagEmoji: '🇧🇦', away: 'Canadá', awayCode: 'CAN', awayFlagEmoji: '🇨🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'Estadio de Seattle', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'B' },
+    { date: '2026-06-21', time: '21:00', home: 'Suiza', homeCode: 'SUI', homeFlagEmoji: '🇨🇭', away: 'Qatar', awayCode: 'QAT', awayFlagEmoji: '🇶🇦', stage: 'Fase de Grupos - Grupo B', stadium: 'Estadio de Los Ángeles', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'B' },
 
     // Grupo C
-    { date: '2026-06-13', time: '18:00', home: 'Brasil', homeCode: 'BRA', homeFlagEmoji: '🇧🇷', away: 'Marruecos', awayCode: 'MAR', awayFlagEmoji: '🇲🇦', stage: 'Fase de Grupos - Grupo C', stadium: 'MetLife Stadium, New Jersey', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-13', time: '21:00', home: 'Haití', homeCode: 'HAI', homeFlagEmoji: '🇭🇹', away: 'Escocia', awayCode: 'SCO', awayFlagEmoji: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', stage: 'Fase de Grupos - Grupo C', stadium: 'Gillette Stadium, Foxborough', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'FS1'] },
-    { date: '2026-06-18', time: '15:00', home: 'Brasil', homeCode: 'BRA', homeFlagEmoji: '🇧🇷', away: 'Haití', awayCode: 'HAI', awayFlagEmoji: '🇭🇹', stage: 'Fase de Grupos - Grupo C', stadium: 'Estadio de Filadelfia', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-18', time: '21:00', home: 'Escocia', homeCode: 'SCO', homeFlagEmoji: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', away: 'Marruecos', awayCode: 'MAR', awayFlagEmoji: '🇲🇦', stage: 'Fase de Grupos - Grupo C', stadium: 'Estadio de New Jersey', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'FS1'] },
-    { date: '2026-06-22', time: '18:00', home: 'Marruecos', homeCode: 'MAR', homeFlagEmoji: '🇲🇦', away: 'Haití', awayCode: 'HAI', awayFlagEmoji: '🇭🇹', stage: 'Fase de Grupos - Grupo C', stadium: 'Estadio de Kansas City', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-22', time: '21:00', home: 'Escocia', homeCode: 'SCO', homeFlagEmoji: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', away: 'Brasil', awayCode: 'BRA', awayFlagEmoji: '🇧🇷', stage: 'Fase de Grupos - Grupo C', stadium: 'Estadio de Nueva York', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
+    { date: '2026-06-13', time: '18:00', home: 'Brasil', homeCode: 'BRA', homeFlagEmoji: '🇧🇷', away: 'Marruecos', awayCode: 'MAR', awayFlagEmoji: '🇲🇦', stage: 'Fase de Grupos - Grupo C', stadium: 'MetLife Stadium, New Jersey', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'C' },
+    { date: '2026-06-13', time: '21:00', home: 'Haití', homeCode: 'HAI', homeFlagEmoji: '🇭🇹', away: 'Escocia', awayCode: 'SCO', awayFlagEmoji: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', stage: 'Fase de Grupos - Grupo C', stadium: 'Gillette Stadium, Foxborough', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'FS1'], group: 'C' },
+    { date: '2026-06-18', time: '15:00', home: 'Brasil', homeCode: 'BRA', homeFlagEmoji: '🇧🇷', away: 'Haití', awayCode: 'HAI', awayFlagEmoji: '🇭🇹', stage: 'Fase de Grupos - Grupo C', stadium: 'Estadio de Filadelfia', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'C' },
+    { date: '2026-06-18', time: '21:00', home: 'Escocia', homeCode: 'SCO', homeFlagEmoji: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', away: 'Marruecos', awayCode: 'MAR', awayFlagEmoji: '🇲🇦', stage: 'Fase de Grupos - Grupo C', stadium: 'Estadio de New Jersey', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'FS1'], group: 'C' },
+    { date: '2026-06-22', time: '18:00', home: 'Marruecos', homeCode: 'MAR', homeFlagEmoji: '🇲🇦', away: 'Haití', awayCode: 'HAI', awayFlagEmoji: '🇭🇹', stage: 'Fase de Grupos - Grupo C', stadium: 'Estadio de Kansas City', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'C' },
+    { date: '2026-06-22', time: '21:00', home: 'Escocia', homeCode: 'SCO', homeFlagEmoji: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', away: 'Brasil', awayCode: 'BRA', awayFlagEmoji: '🇧🇷', stage: 'Fase de Grupos - Grupo C', stadium: 'Estadio de Nueva York', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'C' },
 
     // Grupo D
-    { date: '2026-06-14', time: '21:00', home: 'Estados Unidos', homeCode: 'USA', homeFlagEmoji: '🇺🇸', away: 'Paraguay', awayCode: 'PAR', awayFlagEmoji: '🇵🇾', stage: 'Fase de Grupos - Grupo D', stadium: 'SoFi Stadium, Inglewood', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
-    { date: '2026-06-15', time: '01:00', home: 'Alemania', homeCode: 'GER', homeFlagEmoji: '🇩🇪', away: 'Curazao', awayCode: 'CUW', awayFlagEmoji: '🇨🇼', stage: 'Fase de Grupos - Grupo D', stadium: 'NRG Stadium, Houston', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'] },
+    { date: '2026-06-14', time: '21:00', home: 'Estados Unidos', homeCode: 'USA', homeFlagEmoji: '🇺🇸', away: 'Paraguay', awayCode: 'PAR', awayFlagEmoji: '🇵🇾', stage: 'Fase de Grupos - Grupo D', stadium: 'SoFi Stadium, Inglewood', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'D' },
+    { date: '2026-06-15', time: '01:00', home: 'Alemania', homeCode: 'GER', homeFlagEmoji: '🇩🇪', away: 'Curazao', awayCode: 'CUW', awayFlagEmoji: '🇨🇼', stage: 'Fase de Grupos - Grupo D', stadium: 'NRG Stadium, Houston', status: 'upcoming', score: { home: null, away: null }, broadcasts: ['FOX', 'Telemundo'], group: 'D' },
 ];
 
 let allMatches = [...worldCupMatches];
 let filteredMatches = [...worldCupMatches];
 let currentFilter = 'all';
+let currentGroup = 'all';
 
 // Elementos del DOM
 const matchesGrid = document.getElementById('matchesGrid');
 const filterButtons = document.querySelectorAll('.filter-btn');
+const groupButtons = document.querySelectorAll('.group-btn');
 const searchInput = document.getElementById('searchTeam');
 const lastUpdateSpan = document.getElementById('lastUpdate');
 const refreshIcon = document.getElementById('refreshIcon');
@@ -59,6 +61,15 @@ function setupEventListeners() {
         });
     });
 
+    groupButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            groupButtons.forEach(b => b.classList.remove('active'));
+            e.target.classList.add('active');
+            currentGroup = e.target.dataset.group;
+            applyFilter();
+        });
+    });
+
     searchInput.addEventListener('input', (e) => {
         applySearch(e.target.value);
     });
@@ -66,21 +77,28 @@ function setupEventListeners() {
 
 // Aplicar filtro
 function applyFilter() {
-    if (currentFilter === 'all') {
-        filteredMatches = [...allMatches];
-    } else {
-        filteredMatches = allMatches.filter(match => match.status === currentFilter);
+    let result = [...allMatches];
+
+    // Filtrar por estado
+    if (currentFilter !== 'all') {
+        result = result.filter(match => match.status === currentFilter);
     }
-    
+
+    // Filtrar por grupo
+    if (currentGroup !== 'all') {
+        result = result.filter(match => match.group === currentGroup);
+    }
+
     // Si hay búsqueda activa, aplicarla también
     const searchTerm = searchInput.value.trim().toLowerCase();
     if (searchTerm) {
-        filteredMatches = filteredMatches.filter(match => 
+        result = result.filter(match => 
             match.home.toLowerCase().includes(searchTerm) || 
             match.away.toLowerCase().includes(searchTerm)
         );
     }
-    
+
+    filteredMatches = result;
     renderMatches();
 }
 
@@ -88,16 +106,25 @@ function applyFilter() {
 function applySearch(searchTerm) {
     searchTerm = searchTerm.toLowerCase();
     
-    if (!searchTerm) {
-        filteredMatches = currentFilter === 'all' ? [...allMatches] : allMatches.filter(m => m.status === currentFilter);
-    } else {
-        filteredMatches = allMatches.filter(match =>
-            (match.home.toLowerCase().includes(searchTerm) || 
-             match.away.toLowerCase().includes(searchTerm)) &&
-            (currentFilter === 'all' || match.status === currentFilter)
+    let result = [...allMatches];
+
+    // Aplicar filtros de estado y grupo
+    if (currentFilter !== 'all') {
+        result = result.filter(m => m.status === currentFilter);
+    }
+    if (currentGroup !== 'all') {
+        result = result.filter(m => m.group === currentGroup);
+    }
+
+    // Aplicar búsqueda
+    if (searchTerm) {
+        result = result.filter(match =>
+            match.home.toLowerCase().includes(searchTerm) || 
+            match.away.toLowerCase().includes(searchTerm)
         );
     }
-    
+
+    filteredMatches = result;
     renderMatches();
 }
 
