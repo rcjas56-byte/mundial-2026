@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundial 2026 - En Vivo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>⚽ MUNDIAL 2026 ⚽</h1>
+                <p class="subtitle">Junio 11 - Julio 19, 2026</p>
+                <p class="creator">Creado por <strong>Rodrigo Cejas</strong></p>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchTeam" placeholder="Buscar equipo..." class="search-input">
+                <i class="fas fa-search"></i>
+            </div>
+        </header>
+
+        <!-- Controls -->
+        <div class="controls">
+            <div class="filter-group">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="live">En Vivo</button>
+                <button class="filter-btn" data-filter="upcoming">Próximos</button>
+                <button class="filter-btn" data-filter="finished">Finalizados</button>
+            </div>
+            <div class="refresh-info">
+                <i class="fas fa-sync-alt" id="refreshIcon"></i>
+                <span>Actualización automática cada 30 segundos</span>
+            </div>
+        </div>
+
+        <!-- Matches Container -->
+        <div class="matches-container">
+            <div id="matchesGrid" class="matches-grid">
+                <!-- Los partidos se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+
+        <!-- Broadcast Channels Info -->
+        <div class="broadcast-section">
+            <h2>📺 Dónde Ver en Vivo</h2>
+            <div class="channels-grid">
+                <div class="channel-card argentina">
+                    <h3>🇦🇷 Argentina</h3>
+                    <div class="channels-list">
+                        <div class="channel">
+                            <strong>TyC Sports</strong>
+                            <a href="https://www.tycsports.com" target="_blank" class="channel-link">
+                                <i class="fas fa-external-link-alt"></i> Ir a TyC Sports
+                            </a>
+                        </div>
+                        <div class="channel">
+                            <strong>TV Pública</strong>
+                            <a href="https://www.tvpublica.com.ar" target="_blank" class="channel-link">
+                                <i class="fas fa-external-link-alt"></i> Ir a TV Pública
+                            </a>
+                        </div>
+                        <div class="channel">
+                            <strong>TyC Sports Play (Streaming)</strong>
+                            <a href="https://www.tycsportsplay.com" target="_blank" class="channel-link">
+                                <i class="fas fa-external-link-alt"></i> Ir a TyC Sports Play
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="channel-card mexico">
+                    <h3>🇲🇽 México</h3>
+                    <div class="channels-list">
+                        <div class="channel">
+                            <strong>Televisa</strong>
+                            <a href="https://www.televisa.com" target="_blank" class="channel-link">
+                                <i class="fas fa-external-link-alt"></i> Ir a Televisa
+                            </a>
+                        </div>
+                        <div class="channel">
+                            <strong>TV Azteca</strong>
+                            <a href="https://www.tvazteca.com" target="_blank" class="channel-link">
+                                <i class="fas fa-external-link-alt"></i> Ir a TV Azteca
+                            </a>
+                        </div>
+                        <div class="channel">
+                            <strong>ViX (Streaming Gratis)</strong>
+                            <a href="https://www.vix.com" target="_blank" class="channel-link">
+                                <i class="fas fa-external-link-alt"></i> Ir a ViX
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Mundial 2026 - App En Vivo | Creado por <strong>Rodrigo Cejas</strong></p>
+            <p class="update-time">Última actualización: <span id="lastUpdate">-</span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
